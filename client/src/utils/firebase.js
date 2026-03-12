@@ -3,11 +3,11 @@ import { initializeApp } from "firebase/app";
 import {getAuth, GoogleAuthProvider} from "firebase/auth"
 const firebaseConfig = {
   apiKey: import.meta.env.VITE_FIREBASE_APIKEY,
-  authDomain: "interviewiq-ba6ba.firebaseapp.com",
-  projectId: "interviewiq-ba6ba",
-  storageBucket: "interviewiq-ba6ba.firebasestorage.app",
-  messagingSenderId: "862159592601",
-  appId: "1:862159592601:web:7308d702cd708076ddec08"
+  authDomain: "interviewagent-d05d6.firebaseapp.com",
+  projectId: "interviewagent-d05d6",
+  storageBucket: "interviewagent-d05d6.firebasestorage.app",
+  messagingSenderId: "953919357398",
+  appId: "1:953919357398:web:c4c980e48f37672026e477"
 };
 
 const app = initializeApp(firebaseConfig);
